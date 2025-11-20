@@ -1,0 +1,9 @@
+{
+  "name": "mini-marketplace",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "pytest -q",
+    "start": "npx serve src -l 5000"
+  },
+  "devDependencies": {}
+}

@@ -1,0 +1,25 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Manto Devocional",
+      "description": "Manto bordado a mano, 30x40 cm",
+      "price": 45000,
+      "image": "images/product1.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Rosario Artesanal",
+      "description": "Rosario de cuentas naturales con bolsa protectora",
+      "price": 25000,
+      "image": "images/product2.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Virgen de Cer\u00e1mica",
+      "description": "Figura pintada a mano, 20 cm",
+      "price": 90000,
+      "image": "images/product3.jpg"
+    }
+  ]
+}
